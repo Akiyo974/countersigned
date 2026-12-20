@@ -188,7 +188,22 @@ Honest list, because safety tooling that oversells is worse than none.
 
 v0.2, working and tested (71 tests, including a real MCP client loop over stdio, a real HTTP API with ETags, multi-process SQLite, and regression tests for every finding of an adversarial security review). APIs may still move before 1.0.
 
-## § 12 · Roadmap
+## § 12 · Research
+
+countersigned is also the base of an ongoing research project on **AI agent governance**: how to authorize, audit and undo what agents do in real systems. I am working on it with a collaborator from MIT.
+
+Most agent safety work runs in sandboxes and toy environments. This project tests governance where one wrong action has real consequences: **legacy ERP systems** in production, with orders, inventory and invoices.
+
+The questions we are working on:
+
+- **When should an agent stop and ask?** Which actions need a human signature, and can that be decided from the plan itself (reversibility, blast radius, money at stake)?
+- **Does the review stay real?** A signature without a clear diff is a rubber stamp. We look at how often reviewers modify or reject plans over time, and whether they catch plans seeded on purpose with a known error.
+- **Is the data fit to act on?** A clean, approved, traced plan built on pending entries or missing source documents is still wrong. We are exploring a data readiness check that runs before an agent may propose any write.
+- **What does it cost?** How much safety does plan / approve / apply add, and how much does it slow the agent down?
+
+Findings, benchmarks and write ups will land in this repository as they come. If you work on agent safety, run AI inside business systems, or want to compare notes, open an issue or a discussion.
+
+## § 13 · Roadmap
 
 - [ ] Python SDK with the same plan format, so one ledger serves both ecosystems
 - [x] SQLite store (`countersigned/sqlite`, built on `node:sqlite`)
@@ -200,10 +215,10 @@ v0.2, working and tested (71 tests, including a real MCP client loop over stdio,
 - [ ] OpenTelemetry export of ledger events
 - [ ] Ledger anchoring (periodic hash published to git or a transparency log)
 
-## § 13 · Contributing
+## § 14 · Contributing
 
 Issues, adapters and ideas are welcome: see [CONTRIBUTING.md](https://github.com/Akiyo974/countersigned/blob/main/CONTRIBUTING.md) and the [Code of Conduct](https://github.com/Akiyo974/countersigned/blob/main/CODE_OF_CONDUCT.md). Found a way around a safety guarantee? Please report it privately, see [SECURITY.md](https://github.com/Akiyo974/countersigned/blob/main/SECURITY.md).
 
-## § 14 · License
+## § 15 · License
 
 [MIT](https://github.com/Akiyo974/countersigned/blob/main/LICENSE)
