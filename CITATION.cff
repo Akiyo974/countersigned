@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use countersigned in your work or research, please cite it as below."
+type: software
+title: "countersigned: plan / approve / apply for AI agent actions"
+abstract: >-
+  countersigned brings Terraform-style plan / approve / apply to the actions of
+  AI agents. A plan observes the current state, checks business rules and
+  previews its exact effects; a human or a policy signs that exact plan; apply
+  re-checks for drift, executes with idempotency keys, verifies every step
+  against the real system, compensates in reverse on failure and records
+  everything in a tamper-evident ledger. It is also the base of ongoing research
+  on AI agent governance in real business systems such as legacy ERPs.
+authors:
+  - family-names: "Dijoux"
+    given-names: "Christen"
+repository-code: "https://github.com/Akiyo974/countersigned"
+url: "https://akiyo974.github.io/countersigned/"
+license: MIT
+version: "0.2.1"
+date-released: "2026-11-04"
+keywords:
+  - ai-agents
+  - agent-safety
+  - ai-governance
+  - human-in-the-loop
+  - model-context-protocol
+  - audit-log
+  - erp
